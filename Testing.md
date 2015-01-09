@@ -4,11 +4,23 @@
 brew install chromedriver
 ```
 
+then try:
+`npm test`
+
+If you get any errors first try changing the http server port:
+
 ```
 ./setup.sh
-# Defaults: TEST_SERVER_PORT=8080
+# Defaults: TEST_SERVER_PORT=8880
 TEST_SERVER_PORT=8080 \
-BROWSER_NAME='chrome' \
+npm test
+```
+
+To test firefox please run:
+
+```
+./setup.sh
+BROWSER_NAME='firefox' \
 npm test
 ```
 
