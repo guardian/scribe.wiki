@@ -8,7 +8,7 @@ Scribe is released via both [Bower](http://bower.io/) and [NPM](https://www.npmj
   [mversion](https://github.com/mikaelbr/mversion#usage-cli)). (If releasing a
   plugin, run the script inside this repository from the plugin’s directory.)
 * Checkout the `dist` branch to check you're happy with the compilation result.
-  If you are, run `git push; git push --tags`. (The `dist` tree is for
+  If you are, run `git push && git push --tags`. (The `dist` tree is for
   distribution via Bower).
 
 ## npm
