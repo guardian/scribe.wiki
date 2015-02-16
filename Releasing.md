@@ -30,3 +30,5 @@ Scribe is released via both [Bower](http://bower.io/) and [NPM](https://www.npmj
   components)
 * Commit using version number as the message (OR plugin version)
 * `git push`
+
+Finally check the [example page](http://guardian.github.io/scribe)
