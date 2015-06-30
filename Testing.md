@@ -2,6 +2,9 @@
 ```
 # Mac only
 brew install chromedriver
+
+# or install via npm (can also be installed globally with -g)
+npm install chromedriver
 ```
 
 then try:
@@ -16,7 +19,7 @@ TEST_SERVER_PORT=8080 \
 npm test
 ```
 
-To test firefox please run:
+To test with firefox (no driver required) please run:
 
 ```
 ./setup.sh
