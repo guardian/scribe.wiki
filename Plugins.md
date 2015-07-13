@@ -15,3 +15,10 @@ all of which can be seen in use in our [example](http://guardian.github.io/scrib
 * [scribe-plugin-sanitizer](https://github.com/guardian/scribe-plugin-sanitizer)
 * [scribe-plugin-smart-lists](https://github.com/guardian/scribe-plugin-smart-lists)
 * [scribe-plugin-toolbar](https://github.com/guardian/scribe-plugin-toolbar)
+
+## Coursera plugins
+
+These plugins have been developed by Coursera [demo](http://coursera.github.io/scribe-plugins/) as part of their course editing software.
+
+* [scribe-plugin-table-command](https://github.com/coursera/scribe-plugin-table-command) table editing
+* [scribe-plugin-placeholder](https://github.com/coursera/scribe-plugin-placeholder) put placeholder text into a Content Editable element
