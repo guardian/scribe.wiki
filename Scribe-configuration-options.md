@@ -1,12 +1,12 @@
 This documentation is based on the `3.2.0` release.
 
-### `allowBlockElements`
+## allowBlockElements
 
 Boolean, default `true`
 
 Enable/disable block element mode.
 
-### `undo`
+## undo
 
 Configuration object, defaults to:
 
@@ -28,7 +28,7 @@ undo: {
 }
 ```
 
-### `defaultCommandPatches`
+## defaultCommandPatches
 
 Array of strings, defaults to:
 
@@ -45,7 +45,7 @@ Array of strings, defaults to:
 
 Defines which command patches should be loaded by default. You can use this option to load only a subset of the default command patches.
 
-### `defaultFormatters`
+## defaultFormatters
 
 Array of strings, defaults to:
 
@@ -61,7 +61,7 @@ Defines which formatters should be loaded by default. You can use this option to
 * `escapeHtmlCharactersFormatter` converts the characters "&", "<", ">", '"', "'", and "`"  to their corresponding HTML entities;
 * `replaceNbspCharsFormatter` replaces sequences of consecutive whitespace characters (including `&nbsp;`) with a single space character.
 
-### `defaultPlugins`
+## defaultPlugins
 
 Array of strings, defaults to an array based on block element mode.
 
