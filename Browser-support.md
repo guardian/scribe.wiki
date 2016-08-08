@@ -21,4 +21,3 @@ From Scribe v3 we will increasingly be supporting only evergreen browsers and th
 If you want to use Scribe with non-supported browsers here is a list of polyfills you will need.
 
 * `Object.assign`
-#1uzgoogluz
